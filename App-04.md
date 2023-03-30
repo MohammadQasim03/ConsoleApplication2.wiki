@@ -76,6 +76,10 @@ The user can:-
 ![](https://user-images.githubusercontent.com/114746600/228829745-a777e4e8-4cba-4d5b-8ce6-4314b195d8ea.png)
 
 
+# (8) Unlike Post 
+
+
+![](https://user-images.githubusercontent.com/114746600/228839527-a5e34ca5-ffdf-4510-a1c4-64824a234012.png)
 
 
 
