@@ -62,6 +62,9 @@ The user can:-
 # (5) Display Post By Author 
 
 
+![](https://user-images.githubusercontent.com/114746600/228837190-45f7b661-2e7d-4584-9e21-a12c1338bb20.png)
+
+
 # (6) Add Comments to the Post 
 
 
