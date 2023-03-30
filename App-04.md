@@ -34,7 +34,8 @@ The user can:-
 ## Design
 ### UML: Use Case Diagram 
 
-![](https://user-images.githubusercontent.com/114746600/228818403-05b2b1f8-e5fe-4e58-8c3a-75ecb01d6ba5.jpg)
+
+![](https://user-images.githubusercontent.com/114746600/228986730-8a7634bd-aebb-45d0-bd28-2b6e97434665.jpg)
 
 ### UML: Class Diagram
 *to be replaced by the student*
