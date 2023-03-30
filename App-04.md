@@ -54,6 +54,12 @@ The user can:-
 
 ![](https://user-images.githubusercontent.com/114746600/228826190-3924252a-f255-4a70-b631-c56b3a2a9625.png)
 
+# (4) Display All 
+
+
+![](https://user-images.githubusercontent.com/114746600/228827072-33897691-e8fe-40c2-ac2c-d034ccc821d7.png)
+
+
 
 
 
