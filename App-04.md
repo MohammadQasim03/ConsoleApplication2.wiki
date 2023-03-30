@@ -44,6 +44,13 @@ The user can:-
 
 ![](https://user-images.githubusercontent.com/114746600/228821285-28198817-f094-4dde-b10e-60c2af4b9c29.png)
 
+# (2) Post Image
+
+
+![](https://user-images.githubusercontent.com/114746600/228825096-b9c30c8a-2322-487d-8fad-c1d4ad56f43c.png)
+
+
+
 ### Black Box Testing
 *NONE*
 ## Evaluation
