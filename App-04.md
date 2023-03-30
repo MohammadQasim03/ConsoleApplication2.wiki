@@ -40,7 +40,10 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing
-*Just add a screen shot of the 9 features listed*
+# (1) Post Message 
+
+![](https://user-images.githubusercontent.com/114746600/228821285-28198817-f094-4dde-b10e-60c2af4b9c29.png)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation
