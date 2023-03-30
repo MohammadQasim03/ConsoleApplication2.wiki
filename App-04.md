@@ -65,6 +65,8 @@ The user can:-
 # (6) Add Comments to the Post 
 
 
+![](https://user-images.githubusercontent.com/114746600/228828718-1b005809-1ec4-4bc4-bf5b-d28f5d87f090.png)
+
 
 
 
