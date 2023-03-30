@@ -49,7 +49,11 @@ The user can:-
 
 ![](https://user-images.githubusercontent.com/114746600/228825096-b9c30c8a-2322-487d-8fad-c1d4ad56f43c.png)
 
-# (3) Remove post 
+# (3) Remove the Post 
+
+
+![](https://user-images.githubusercontent.com/114746600/228826190-3924252a-f255-4a70-b631-c56b3a2a9625.png)
+
 
 
 
