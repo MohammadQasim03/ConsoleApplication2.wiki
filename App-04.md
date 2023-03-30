@@ -70,6 +70,9 @@ The user can:-
 # (7) Like Post 
 
 
+![](https://user-images.githubusercontent.com/114746600/228829745-a777e4e8-4cba-4d5b-8ce6-4314b195d8ea.png)
+
+
 
 
 
