@@ -49,6 +49,8 @@ The user can:-
 
 ![](https://user-images.githubusercontent.com/114746600/228825096-b9c30c8a-2322-487d-8fad-c1d4ad56f43c.png)
 
+# (3) Remove post 
+
 
 
 ### Black Box Testing
