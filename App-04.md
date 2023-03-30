@@ -59,6 +59,11 @@ The user can:-
 
 ![](https://user-images.githubusercontent.com/114746600/228827072-33897691-e8fe-40c2-ac2c-d034ccc821d7.png)
 
+# (5) Display Post By Author 
+
+
+# (6) Add Comments to the Post 
+
 
 
 
