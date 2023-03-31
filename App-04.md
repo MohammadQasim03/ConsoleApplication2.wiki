@@ -38,9 +38,8 @@ The user can:-
 ![](https://user-images.githubusercontent.com/114746600/228986730-8a7634bd-aebb-45d0-bd28-2b6e97434665.jpg)
 
 ### UML: Class Diagram
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
-## Testing
+
+![](https://user-images.githubusercontent.com/114746600/228990638-1489369d-d6b7-4ded-8c2a-02e623824f4a.jpg)
 # (1) Post Message 
 
 ![](https://user-images.githubusercontent.com/114746600/228821285-28198817-f094-4dde-b10e-60c2af4b9c29.png)
