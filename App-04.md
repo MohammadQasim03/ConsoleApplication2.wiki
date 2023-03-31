@@ -84,16 +84,24 @@ The user can:-
 
 
 ### Black Box Testing
-| Test No | Test Description  | Data Entered | Expected Result | Actual Result | Comments |
-|1|Display Menu|10|Invalid try between 1 to 9!|Invalid try between 1 to 9| Correct!|
-|2|Display Menu|A|Invalid try between 1 to 9!|Invalid try between 1 to 9| Correct!|
-
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Post  a message | Hello MO! |The message "Hello Mo!" is added to the list of posts|added to the list of posts|Correct!|
+| 02 |Post an image|" Mohammad Qasim Matloob.jpg"|The image "Mohammad Qasim Matloob.jpg" is added to the list of posts| Added to post Image   | Correct! |
+| 03 |Remove a post|ID: 1| Has been Removed! | has been Removed!  |Correct! |
+| 04 | Display all posts|None|All the posts in the list are displayed|All the posts in the list are displayed|Correct! |
+| 05 |Display posts by author. |Author: Mohammad Qasimm Matloob | All posts by MQM are displayed |All posts by MQM are displayed |Correct! |
+| 06 |Add a comment to a post|ID: 1 "I love MO" | The comment "I love Mo"  is added to the post Id: 1  |The comment I love Mo is added to the post ID: 1 |Correct! |
+| 07 |Like a post|ID: 2| This post has been liked by 1 person  |This post has been liked by 1 person |Correct! |
+| 08 |Unlike a post|ID: 1|This post has been disliked by 1 person|This post has been disliked by 1 person|Correct! |
+| 09 |Post an empty message|" |The message is not added to the list of posts|The message is not added to the list of posts|Correct! |
+| 10 |Remove a non-existent post| ID: 9999999|An error message is displayed indicating that the post with ID 9999 does not exist|An error message is displayed indicating that the post with ID 9999 does not exist |Correct! |
 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement:- the implementation of extra features including groups, private chat, and user profile personalisation.
+2. Improvement:- Improved search functionality to enable users to find posts and users more easily.
+3. Improvement:-  Should have added a web application Interface for this Social network application.
+4. limitation:- limiting the number of postings a user can make in a certain time frame to prevent spam and encourage high-quality material.
+5.  Extension:- Addition of a user profile feature to the social network inheritance system may be possible.
