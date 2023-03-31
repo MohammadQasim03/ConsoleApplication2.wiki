@@ -84,7 +84,12 @@ The user can:-
 
 
 ### Black Box Testing
-*NONE*
+| Test No | Test Description  | Data Entered | Expected Result | Actual Result | Comments |
+|1|Display Menu|10|Invalid try between 1 to 9!|Invalid try between 1 to 9| Correct!|
+|2|Display Menu|A|Invalid try between 1 to 9!|Invalid try between 1 to 9| Correct!|
+
+
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
